@@ -14,7 +14,7 @@ Repo rules only. Project-wide rules (Cowork, content approval, folder maps, bran
 
 - `src/pages/`: file-based routing. Pages: `index`, `about`, `book`, `book-landing`, `contact`, `newsletter`, `speaking`, `links`, `podcast`, `video`, `privacy`, `404`, `blog/index`, `blog/[...slug]`.
 - `src/components/`: `Header`, `Footer`, `BlogCard`, `EmailCapture`, `ImageCarousel`, `SocialIcon`, `VideoBackground`. `src/layouts/`: `BaseLayout`, `BlogPostLayout`.
-- `src/content/blog/`: blog posts (10 today). Schema in `src/content.config.ts`.
+- `src/content/blog/`: blog posts (12 as of 2026-12-10). Schema in `src/content.config.ts`.
 - `src/data/site-config.ts`: nav links, social links, site metadata.
 - `src/styles/global.css`: Tailwind directives and custom classes (`.author-bio`, `section-padding`).
 - `middleware.ts` (repo root): Vercel edge; `book.undividedallegiance.com` rewrites to `/book-landing/`.
