@@ -3,39 +3,40 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const episodes = [
   {
+    number: 'T',
+    title: 'The Remnant | Trailer',
+    date: 'Tuesday, December 22, 2026',
+  },
+  {
     number: 1,
-    title: 'Why the Church Chose Comfort Over Truth',
-    description: 'In the pilot episode, we examine how the American Church systematically traded biblical authority for cultural relevance, and why naming it matters.',
-    date: 'Coming Soon',
-  },
-  {
-    number: 2,
-    title: 'The Sin We Renamed',
-    description: 'How softening the language of sin has made the Church less honest, and why honest naming is the more compassionate path.',
-    date: 'Coming Soon',
-  },
-  {
-    number: 3,
-    title: 'What the Remnant Owes the World',
-    description: 'Faithfulness holds its ground. The remnant has a responsibility: to be present.',
-    date: 'Coming Soon',
+    title: 'The Remnant Has Always Been Small',
+    date: 'Tuesday, December 29, 2026',
   },
 ];
 ---
 
-<BaseLayout title="Podcast" description="The Undivided Allegiance podcast: prophetic conversations on faith, culture, and biblical fidelity." noindex={true}>
+<BaseLayout title="Podcast" description="The Remnant: a Christian podcast created and hosted by Drew Reitzel. New episodes every Tuesday." noindex={true}>
   <!-- Hero -->
   <section class="section-padding bg-black">
     <div class="container mx-auto px-6 max-w-4xl">
       <div class="fade-in">
         <span class="text-red text-sm font-semibold uppercase tracking-[0.2em] block mb-6">Podcast</span>
-        <h1 class="mb-6">The Undivided Allegiance Podcast</h1>
+        <h1 class="mb-6">The Remnant</h1>
         <div class="divider mb-6"></div>
         <p class="text-muted-light text-xl leading-relaxed max-w-2xl">
           Conversations for the remnant. Unfiltered. Uncompromising.
           Rooted in Scripture. Spoken in love.
         </p>
       </div>
+    </div>
+  </section>
+
+  <!-- About the show -->
+  <section class="py-12 bg-black">
+    <div class="container mx-auto px-6 max-w-4xl">
+      <p class="text-muted leading-relaxed fade-in">
+        The Remnant is a Christian podcast created and hosted by Drew Reitzel. Its teachings, theological perspectives, and editorial direction originate with Drew's original writings and work. AI assists with script development and voice production, using an authorized clone of Drew's voice alongside AI co-host Bella. Every episode is reviewed and approved by Drew before publication.
+      </p>
     </div>
   </section>
 
@@ -71,7 +72,7 @@ const episodes = [
                   <span class="text-muted text-xs uppercase tracking-wider">{episode.date}</span>
                 </div>
                 <h3 class="text-xl mb-3">{episode.title}</h3>
-                <p class="text-muted leading-relaxed">{episode.description}</p>
+                {episode.description && <p class="text-muted leading-relaxed">{episode.description}</p>}
               </div>
             </div>
           </article>
