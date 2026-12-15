@@ -5,13 +5,20 @@ const episodes = [
   {
     number: 'T',
     title: 'The Remnant | Trailer',
-    date: 'Tuesday, December 22, 2026',
+    date: 'Out now: Tuesday, December 15, 2026',
   },
   {
     number: 1,
     title: 'The Remnant Has Always Been Small',
     date: 'Tuesday, December 29, 2026',
   },
+];
+
+// Listening platforms. Add a platform with its url when the show is live there.
+const platforms = [
+  { name: 'Spotify', url: 'https://open.spotify.com/show/5B5reKHLL3ylBwr3Y31cqQ' },
+  { name: 'Apple Podcasts', url: 'https://podcasts.apple.com/us/podcast/the-remnant/id6847634691' },
+  { name: 'YouTube' },
 ];
 ---
 
@@ -46,10 +53,16 @@ const episodes = [
       <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
         <p class="text-cream font-semibold">Subscribe wherever you listen:</p>
         <div class="flex flex-wrap gap-4">
-          {['Apple Podcasts', 'Spotify', 'YouTube'].map((platform) => (
-            <span class="px-5 py-2 bg-black border border-cream/10 text-muted text-sm">
-              {platform}: Coming Soon
-            </span>
+          {platforms.map((platform) => (
+            platform.url ? (
+              <a href={platform.url} target="_blank" rel="noopener noreferrer" class="px-5 py-2 bg-black border border-red/60 text-cream text-sm hover:bg-red/15 transition-colors">
+                Listen on {platform.name}
+              </a>
+            ) : (
+              <span class="px-5 py-2 bg-black border border-cream/10 text-muted text-sm">
+                {platform.name}: Coming Soon
+              </span>
+            )
           ))}
         </div>
       </div>
