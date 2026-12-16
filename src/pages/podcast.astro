@@ -55,14 +55,14 @@ const platforms = [
     <div class="container mx-auto px-6">
       <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
         <p class="text-cream font-semibold">Subscribe wherever you listen:</p>
-        <div class="flex flex-wrap gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 w-full sm:w-auto">
           {platforms.map((platform) => (
             platform.url ? (
-              <a href={platform.url} target="_blank" rel="noopener noreferrer" class="px-5 py-2 bg-black border border-red/60 text-cream text-sm hover:bg-red/15 transition-colors">
+              <a href={platform.url} target="_blank" rel="noopener noreferrer" class="block text-center whitespace-nowrap px-5 py-2 bg-black border border-red/60 text-cream text-sm hover:bg-red/15 transition-colors">
                 Listen on {platform.name}
               </a>
             ) : (
-              <span class="px-5 py-2 bg-black border border-cream/10 text-muted text-sm">
+              <span class="block text-center whitespace-nowrap px-5 py-2 bg-black border border-cream/10 text-muted text-sm">
                 {platform.name}: Coming Soon
               </span>
             )
