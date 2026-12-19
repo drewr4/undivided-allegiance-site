@@ -33,7 +33,7 @@ Repo rules only. Project-wide rules (Cowork, content approval, folder maps, bran
 
 ### Page notes
 
-- `podcast.astro`: Coming Soon placeholder. `video.astro`: single section pointing to YouTube, noindexed until it has real content. `404.astro`: branded, links to Home and `/book/`.
+- `podcast.astro`: The Remnant podcast page (show description, AI-voice disclosure, listening links, episode list by hand). `links.astro`: the podcast comes first (Drew, 2026-12-19), and this page alone uses the podcast cover's red `#A3262A`, set in its own style block; the rest of the site stays `#B41E1E`. `video.astro`: single section pointing to YouTube, noindexed until it has real content. `404.astro`: branded, links to Home and `/book/`.
 - `speaking.astro`: copy comes from the approved WNTH media kit (bio, three topics, three interview angles). **The H1 "Bring the Message to Your Community" is asserted by the Site Health Monitor; do not change it without updating `ops/scripts/sitehealthmonitor.gs`.**
 - `book-landing.astro`: the `book.` subdomain page. Its Order Now buttons link to `/book/`, not Amazon.
 
