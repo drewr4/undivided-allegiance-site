@@ -2,7 +2,7 @@ export const SITE = {
   website: 'https://www.undividedallegiance.com',
   title: 'Undivided Allegiance',
   author: 'Drew Reitzel',
-  description: 'Calling the Church back to biblical fidelity in an age of cultural compromise.',
+  description: 'Inviting the Church into wholehearted allegiance to Christ in an age of cultural compromise.',
   ogImage: '/og-default.png',
   postsPerPage: 9,
 };
